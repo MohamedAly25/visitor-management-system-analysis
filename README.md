@@ -2,7 +2,6 @@
 
 ![Project Status](https://img.shields.io/badge/status-analysis%20complete-brightgreen)
 ![Documentation](https://img.shields.io/badge/docs-comprehensive-blue)
-![Level](https://img.shields.io/badge/level-junior%20BA%2FSA-orange)
 
 ## 🎯 Project Overview
 A comprehensive portfolio project showcasing Business Analysis and System Analysis capabilities through complete documentation of an enterprise Visitor Management System. This project demonstrates the full analysis lifecycle from stakeholder engagement to technical specification.
@@ -100,12 +99,12 @@ A comprehensive portfolio project showcasing Business Analysis and System Analys
 ## 👤 About
 
 **Author**: Mohamed Aly  
-**Role**: Junior Business Analyst / Systems Analyst  
+**Role**: Business Analyst / Systems Analyst  
 **Focus**: Requirements engineering, data modeling, system architecture documentation
 
 ## 📞 Connect
 
-This project demonstrates professional-level documentation and analysis skills suitable for junior BA/SA roles in enterprise environments.
+This project demonstrates professional-level documentation and analysis skills for BA/SA roles.
 
 ---
 

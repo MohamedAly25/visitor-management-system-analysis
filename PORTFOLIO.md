@@ -1,7 +1,7 @@
 # Project Summary - Visitor Management System
 
 ## Overview
-This portfolio project demonstrates junior-level Business Analysis and System Analysis skills through comprehensive documentation of a Visitor Management System.
+This portfolio project demonstrates Business Analysis and System Analysis skills through comprehensive documentation of a Visitor Management System.
 
 ## What's Included
 
@@ -23,14 +23,14 @@ This portfolio project demonstrates junior-level Business Analysis and System An
 ✅ **Visual Diagrams** - Mermaid ERD, component diagram, sequence diagram  
 ✅ **CV-Ready Case Study** - Portfolio summary with responsibilities and outcomes
 
-## Junior-Level Scope
-This project reflects realistic responsibilities for a junior BA/SA role:
-- **Requirements gathering** under senior guidance
-- **Documentation** of stakeholder needs and technical specifications
-- **Diagram creation** using standard tools (Mermaid, ERD)
-- **Process modeling** for core workflows
-- **Data modeling** following established patterns
-- **Supporting deliverables** for engineering handoff
+## Project Scope
+This project reflects comprehensive BA/SA responsibilities:
+- **Requirements engineering** from stakeholder engagement through specification
+- **Documentation** of business cases, stakeholder needs, and technical specifications
+- **Diagram creation** using industry-standard tools (Mermaid, ERD)
+- **Process modeling** for complete workflows
+- **Data modeling** with governance and compliance considerations
+- **Architecture definition** and engineering handoff deliverables
 
 ## How to Use This Portfolio
 
